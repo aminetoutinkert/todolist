@@ -1,16 +1,45 @@
-# React + Vite
+## Simple TodoList
+## Contexte du projet
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Dans le cadre de l’apprentissage des bases de ReactJS, vous allez développer une petite application appelée "ToDo". Ce projet vous permettra de pratiquer les concepts essentiels de React : la création de composants, la gestion de l’état (useState), l'interaction utilisateur (saisie, clic) et le rendu dynamique d'une liste.
+L’objectif est de concevoir une interface simple et fonctionnelle permettant à l’utilisateur d’ajouter, afficher et supprimer des tâches. 
 
-Currently, two official plugins are available:
+## Fonctionnalités clés
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+● Champ de saisie pour entrer une nouvelle tâche.
+● Bouton Ajouter pour insérer la tâche dans la liste.
+● Affichage dynamique de la liste des tâches.
+● Possibilité de supprimer une tâche en cliquant sur une croix X.
 
-## React Compiler
+## User Stories
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+En tant qu’utilisateur :
+● Je veux ajouter une tâche à ma liste.
+● Je veux voir toutes mes tâches dans une liste claire.
+● Je veux pouvoir supprimer une tâche.
 
-## Expanding the ESLint configuration
+## Modalités pédagogiques
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+● Travail individuel.
+● Vous devez utiliser uniquement ReactJS avec le hook
+(useState).
+● L’objectif est de maîtriser les bases de la gestion d’état et du
+rendu dynamique.
+
+## Livrables attendus
+
+● Un projet React fonctionnel (dépôt Github).
+● Un fichier TodoList.jsx bien commenté et lisible.
+● Une démonstration en local ou via un partage d’écran.
+
+## Remarques
+
+● Le design n’a pas besoin d’être stylisé pour l’instant. La
+fonctionnalité est prioritaire.
+● La suppression doit se faire via l’index de la tâche.
+
+## Docs & Conseils
+
+● Le rôle du useState pour chaque variable (tache, taches),
+● Comment fonctionne la suppression avec splice(),
+● Le fonctionnement de .map() pour afficher la liste.
